@@ -15,6 +15,7 @@ const Videos = ({ searchData }) => {
 
   async function fetchVideosHandler() {
     try {
+      // soon to be hidden
       const key = "YOUR_API_KEY";
 
       const response = await fetch(
