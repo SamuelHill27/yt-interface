@@ -9,8 +9,8 @@ const Videos = ({ searchData, onChannelSelect }) => {
 
   useEffect(() => {
     if (searchData && searchData.searchTerm !== "") {
-      // soon to be hidden
-      const key = "YOUR_API_KEY";
+      // set in .env.local, which is not committed
+      const key = process.env.REACT_APP_YOUTUBE_API_KEY;
 
       // differentiating between channel shortcut search and search bar search
       let url = "error";
