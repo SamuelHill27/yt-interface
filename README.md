@@ -21,10 +21,20 @@ The app uses the YouTube Data API v3. One request finds the matching videos, and
 
 You need Node.js and your own YouTube Data API key.
 
+Create a file called `.env.local` in the project folder containing your key:
+
+```
+REACT_APP_YOUTUBE_API_KEY=your-key-here
+```
+
+Then run:
+
 ```bash
 npm install
 npm start
 ```
+
+The key is included in the built app, so restrict it to the YouTube Data API and your site's address in Google Cloud.
 
 ## Built with
 
